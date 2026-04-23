@@ -1,0 +1,41 @@
+
+body{
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    margin: 0;
+}
+.container{
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    padding:30px;
+    background-color:rgb(30, 4, 49);
+    color: white;
+}
+
+#homescore{
+    border: 2px solid black;
+    padding: 50px;
+    background-color: black;
+    color: red;
+}
+#guestscore{
+    border: 2px solid black;
+    padding: 50px;
+    background-color: black;
+    color: red;
+}
+button{
+    background-color: rgb(45, 10, 70);
+    color: white; 
+    border: 1px solid white;
+
+}
+.hoopers{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
